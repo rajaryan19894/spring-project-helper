@@ -1,0 +1,4 @@
+1. Update EntityPackage without basePackage
+2. upgrade getModel by each classes.
+3. validate with switch application.yml by classes - take suggestion from AI
+4. implement {} dynamicPath in pkg - started inprogress
