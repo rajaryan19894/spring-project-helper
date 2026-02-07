@@ -11,5 +11,3 @@ public class ProjectBuilderApplication {
         SpringApplication.run(ProjectBuilderApplication.class, args);
     }
 }
-//Owner avatar
-//spring-project-builder
