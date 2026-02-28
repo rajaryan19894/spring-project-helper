@@ -1,11 +1,11 @@
 server:
-  port: 8081
+  port: 8090
 
 project:
-  path: "/Users/raj.aryan/Work/codebase/personal/"
-  name: "expy"
+  path: "/Users/raj.aryan/Work/codebase/personal/zippie-platform/"
+  name: "zippie-file-service"
   source-root: "/src/main/java"
-  base-package: "com.googne.expy"
+  base-package: "com.googne.zippie.service.file"
 
 packages:
   model: "model"
@@ -37,14 +37,14 @@ persistence:
   id-type: "String"
   repository-type: "JpaRepository"
 
-generator:
-  input:
-    model-class: "Apple"
-    generate:
-      dto: true
-      mapper: true
-      validator: true
-      repository: false
-      service: true
-      service-impl: false # not in scope of this project
-      controller: true
+#generator:
+#  input:
+#    model-class: "Apple"
+#    generate:
+#      dto: true
+#      mapper: true
+#      validator: true
+#      repository: false
+#      service: true
+#      service-impl: false # not in scope of this project
+#      controller: true
